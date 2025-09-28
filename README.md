@@ -28,12 +28,6 @@ SceneKit – Real-time 3D rendering
 
 ---
 
-## 💡 Future Ideas  
-🌙 Add the Moon orbiting Earth  
-🔆 Dynamic sunlight (day/night cycle)  
-🌐 Extra constellations or Milky Way background  
-
----
 
 ## 🤝 Contributing  
 Contributions, issues, and ideas are welcome! Feel free to open a PR 🚀
